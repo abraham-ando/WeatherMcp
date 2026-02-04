@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution/">
+    <File Path=".mcp.json" />
+    <File Path="LICENSE.txt" />
+    <File Path="readme.md" />
+  </Folder>
+  <Project Path="WeatherMcp.AppHost/WeatherMcp.AppHost.csproj" />
+  <Project Path="WeatherMcp.Client/WeatherMcp.Client.csproj" />
+  <Project Path="WeatherMcp.Server/WeatherMcp.Server.csproj" />
+  <Project Path="WeatherMcp.ServiceDefaults/WeatherMcp.ServiceDefaults.csproj" />
+</Solution>

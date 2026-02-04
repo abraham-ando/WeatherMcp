@@ -1,0 +1,14 @@
+{
+  "inputs": [],
+  "servers": {
+    "WeatherMcpServer": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "WeatherMcp.Server/WeatherMcp.Server.csproj"
+      ]
+    }
+  }
+}
